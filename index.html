@@ -3,16 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Al Dimashqi | Authentic Syrian Cuisine</title>
-  <meta name="description" content="Experience the authentic tastes of Damascus at Al Dimashqi Restaurant in Abu Dhabi. Home of the finest Syrian cuisine." />
+  <title>The View By Wave | Coastal Luxury Dining in Sharjah</title>
+  <meta name="description" content="Experience the perfect harmony of coastal tranquility and urban luxury at The View By Wave, Al Rabi Tower, Sharjah." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
   <!-- Navbar -->
-  <header>
+  <header id="header">
     <div class="nav-container">
-      <a href="index.html" class="logo">Al Dimashqi</a>
+      <a href="index.html" class="logo">
+        <img src="assets/logo.png" alt="The View By Wave" width="60" height="60" />
+      </a>
       <nav class="nav-links">
         <a href="index.html" class="active">Home</a>
         <a href="menu.html">Menu</a>
@@ -21,12 +23,12 @@
       </nav>
       <div class="controls">
         <button id="themeToggle" class="control-btn" aria-label="Toggle Dark Mode">🌓</button>
-        <button id="langToggle" class="control-btn" aria-label="Toggle RTL">AR</button>
         <button id="menuBtn" class="menu-toggle">☰</button>
       </div>
     </div>
     <!-- Mobile Menu -->
     <div id="mobileMenu" class="mobile-menu">
+      <button id="closeBtn" class="close-btn" aria-label="Close Menu">×</button>
       <a href="index.html">Home</a>
       <a href="menu.html">Menu</a>
       <a href="about.html">About</a>
@@ -34,94 +36,186 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
   <main>
+    <div class="blob" style="top: 10%; left: -10%;"></div>
+    <div class="blob" style="top: 40%; right: -10%; background: radial-gradient(circle, rgba(233, 196, 106, 0.1) 0%, transparent 70%);"></div>
+
+    <!-- Hero Section -->
     <section class="hero">
+      <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=1920&q=80" alt="The View By Wave" />
       <div class="hero-content">
-        <h1>Experience True Syrian Flavors</h1>
-        <p>Taste the rich traditions and exquisite aromas of historic Damascus, beautifully crafted for your table.</p>
-        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-          <a href="menu.html" class="btn-primary">Explore Our Menu</a>
-          <a href="about.html" class="btn-secondary" style="border-color: white; color: white;">Our Story</a>
+        <h1>Where the City<br>Meets the Sea</h1>
+        <p>Savor artisanal flavors with a breathtaking panoramic view of the Sharjah skyline and the serene waves of the Gulf.</p>
+        <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;">
+          <a href="menu.html" class="btn-primary">Discover Menu</a>
+          <a href="contact.html" class="btn-secondary">Join Us</a>
         </div>
       </div>
     </section>
 
-    <!-- Highlights Section -->
-    <section class="section-padding bg-light">
-      <h2 class="section-title">Chef's Recommendations</h2>
-      <div class="grid-cards">
-        <div class="menu-card fade-in-up" style="animation-delay: 0.1s;" onclick="window.location.href='menu.html'">
-          <div class="menu-card-img">
-            <img src="assets/hummus-500x375.jpg" alt="Creamy Hummus" />
-          </div>
-          <div class="menu-card-content">
-            <h3 class="menu-card-title serif-text">Authentic Hummus</h3>
-            <p class="menu-card-desc">Creamy chickpea blend with tahini, lemon juice, and premium virgin olive oil.</p>
-          </div>
-        </div>
-        <div class="menu-card fade-in-up" style="animation-delay: 0.2s;" onclick="window.location.href='menu.html'">
-          <div class="menu-card-img">
-            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" alt="Mixed Grill" />
-          </div>
-          <div class="menu-card-content">
-            <h3 class="menu-card-title serif-text">Damascus Mixed Grill</h3>
-            <p class="menu-card-desc">A magnificent selection of premium lamb and chicken barbecued to perfection.</p>
-          </div>
-        </div>
-        <div class="menu-card fade-in-up" style="animation-delay: 0.3s;" onclick="window.location.href='menu.html'">
-          <div class="menu-card-img">
-            <img src="https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&w=800&q=80" alt="Shawarma" />
-          </div>
-          <div class="menu-card-content">
-            <h3 class="menu-card-title serif-text">Classic Shawarma</h3>
-            <p class="menu-card-desc">Marinated meat slowly roasted and wrapped in fresh, soft bread.</p>
-          </div>
-        </div>
-      </div>
-      <div style="text-align: center; margin-block-start: 4rem;">
-        <a href="menu.html" class="btn-secondary">View Full Menu</a>
-      </div>
-    </section>
-
-    <!-- Testimonials Section -->
+    <!-- Features Section -->
     <section class="section-padding">
-      <h2 class="section-title">What Our Guests Say</h2>
+      <h2 class="section-title"><span>Our Essence</span>The Signature Experience</h2>
       <div class="grid-cards">
-        <div class="testimonial-card fade-in-up" style="animation-delay: 0.1s; background: var(--card-bg); padding: 2rem; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border: 1px solid var(--border-color);">
-          <div style="color: var(--primary-gold); font-size: 1.5rem; margin-block-end: 1rem;">★★★★★</div>
-          <p style="font-style: italic; color: var(--text-muted); margin-block-end: 1.5rem;">"The most authentic Syrian food in Abu Dhabi. The mixed grill was tender, and the hummus was exactly how my grandmother used to make it. Highly recommended!"</p>
-          <h4 class="serif-text" style="color: var(--primary-red);">— Sarah M.</h4>
+        <div class="menu-card" style="animation-delay: 0.1s;">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80" alt="Coastal Cuisine" />
+          </div>
+          <div class="menu-card-content">
+            <h3 class="menu-card-title">Coastal Cuisine <span class="menu-price">Fine Dining</span></h3>
+            <p class="menu-card-desc">Freshly sourced seafood and Mediterranean-inspired dishes crafted by our world-class chefs.</p>
+          </div>
         </div>
-        <div class="testimonial-card fade-in-up" style="animation-delay: 0.2s; background: var(--card-bg); padding: 2rem; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border: 1px solid var(--border-color);">
-          <div style="color: var(--primary-gold); font-size: 1.5rem; margin-block-end: 1rem;">★★★★★</div>
-          <p style="font-style: italic; color: var(--text-muted); margin-block-end: 1.5rem;">"A truly wonderful dining experience. The ambiance inside is beautiful, and the staff are incredibly hospitable. The Fattoush salad was phenomenal."</p>
-          <h4 class="serif-text" style="color: var(--primary-red);">— Ahmed K.</h4>
+        <div class="menu-card" style="animation-delay: 0.2s;">
+          <div class="menu-card-img">
+             <img src="assets/latte.png" alt="Artisanal Coffee" />
+          </div>
+          <div class="menu-card-content">
+            <h3 class="menu-card-title">Artisanal Coffee <span class="menu-price">Specialty brew</span></h3>
+            <p class="menu-card-desc">Premium specialty beans roasted to perfection, offering the finest coffee experience in Sharjah.</p>
+          </div>
         </div>
-        <div class="testimonial-card fade-in-up" style="animation-delay: 0.3s; background: var(--card-bg); padding: 2rem; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border: 1px solid var(--border-color);">
-          <div style="color: var(--primary-gold); font-size: 1.5rem; margin-block-end: 1rem;">★★★★★</div>
-          <p style="font-style: italic; color: var(--text-muted); margin-block-end: 1.5rem;">"I've been looking for good Shawarma in town and Al Dimashqi definitely delivered. Will be bringing all my friends here."</p>
-          <h4 class="serif-text" style="color: var(--primary-red);">— Liam T.</h4>
+        <div class="menu-card" style="animation-delay: 0.3s;">
+          <div class="menu-card-img">
+            <img src="assets/sunsetlonguer.png" alt="Sunset Lounge" />
+          </div>
+          <div class="menu-card-content">
+            <h3 class="menu-card-title">Sunset Lounge <span class="menu-price">Panoramic</span></h3>
+            <p class="menu-card-desc">Unwind at our panoramic lounge with hand-crafted mocktails as the sun goes down.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Gallery Section -->
-    <section class="section-padding bg-light">
-      <h2 class="section-title">The Dimashqi Experience</h2>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
-        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Restaurant Ambiance" class="fade-in-up" style="inline-size: 100%; block-size: 250px; object-fit: cover; border-radius: 8px; animation-delay: 0.1s; border: 1px solid var(--border-color);" />
-        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="Fine Dining" class="fade-in-up" style="inline-size: 100%; block-size: 250px; object-fit: cover; border-radius: 8px; animation-delay: 0.2s; border: 1px solid var(--border-color);" />
-        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=600&q=80" alt="Chef at Work" class="fade-in-up" style="inline-size: 100%; block-size: 250px; object-fit: cover; border-radius: 8px; animation-delay: 0.3s; border: 1px solid var(--border-color);" />
-        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80" alt="Dining Table" class="fade-in-up" style="inline-size: 100%; block-size: 250px; object-fit: cover; border-radius: 8px; animation-delay: 0.4s; border: 1px solid var(--border-color);" />
+    <!-- About Preview -->
+    <section class="section-padding" style="background: var(--bg-subtle);">
+      <div class="about-grid">
+        <div class="about-img-container">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Restaurant Interior" class="about-img" />
+          <div class="experience-tag">
+            <span style="display: block; font-size: 2.5rem; font-weight: 800;">10+</span>
+            <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px;">Years of Excellence</span>
+          </div>
+        </div>
+        <div class="about-text" style="animation-delay: 0.2s;">
+          <h2 style="font-size: clamp(2.5rem, 5vw, 3.5rem); margin-bottom: 2rem;">Elevated Dining in Al Rabi Tower</h2>
+          <p style="font-size: 1.2rem; margin-bottom: 2rem; color: var(--text-muted);">Located in the prestigious Al Rabi Tower, The View By Wave redefined luxury dining in Sharjah. We bridge the gap between sophisticated urban dining and the calming presence of the sea.</p>
+          <p style="font-size: 1.1rem; margin-bottom: 3rem; color: var(--text-muted); line-height: 2;">Our commitment is to provide an immersive sensory journey—where every plate is a piece of art and every view is a masterpiece.</p>
+          <a href="about.html" class="btn-primary">Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section-padding">
+      <h2 class="section-title"><span>Kind Words</span>Voices of Our Guests</h2>
+      <div class="grid-cards">
+        <div class="testimonial-card" style="animation-delay: 0.1s;">
+          <p style="font-size: 1.2rem; margin-bottom: 3rem; color: var(--text-muted); font-style: italic;">"The view from Al Rabi Tower is unmatched. The combination of the ocean breeze and the exquisite food makes this my favorite spot in Sharjah."</p>
+          <div>
+            <h4 style="font-size: 1.3rem; margin-bottom: 0.5rem; color: var(--primary);">Sarah Al Shamsi</h4>
+            <span style="color: var(--accent); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">Regular Guest</span>
+          </div>
+        </div>
+        <div class="testimonial-card" style="animation-delay: 0.2s;">
+          <p style="font-size: 1.2rem; margin-bottom: 3rem; color: var(--text-muted); font-style: italic;">"A truly premium experience. The attention to detail in the interior design and the service is exceptional. Highly recommend the signature coffee."</p>
+          <div>
+            <h4 style="font-size: 1.3rem; margin-bottom: 0.5rem; color: var(--primary);">James Wilson</h4>
+            <span style="color: var(--accent); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">Coffee Connoisseur</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="section-padding reservation-banner" style="background: linear-gradient(rgba(2, 6, 23, 0.8), rgba(2, 6, 23, 0.8)), url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1920&q=80'); background-attachment: fixed; background-size: cover; color: white; text-align: center;">
+      <div style="max-width: 900px; margin: 0 auto;">
+        <h2 style="font-size: clamp(2rem, 8vw, 4.5rem); margin-bottom: 2rem;">Host Your Moments</h2>
+        <p style="font-size: 1.2rem; margin-bottom: 3.5rem; opacity: 0.8; font-weight: 300;">From intimate dinners to corporate gatherings, experience the perfect backdrop at Al Rabi Tower.</p>
+        <a href="contact.html" class="btn-primary">Book Your Table</a>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section-padding" style="background: var(--bg-subtle);">
+      <h2 class="section-title"><span>Visual Journey</span>The Wave Gallery</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item" style="animation-delay: 0.1s;">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80" alt="Dining" />
+          <div class="gallery-overlay">
+            <h3 style="color: white; margin-bottom: 1rem;">Ambiance</h3>
+            <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Modern elegance meets coastal tranquility.</p>
+          </div>
+        </div>
+        <div class="gallery-item" style="animation-delay: 0.2s;">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=600&q=80" alt="Chef" />
+          <div class="gallery-overlay">
+             <h3 style="color: white; margin-bottom: 1rem;">Artistry</h3>
+             <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Crafting culinary perfection daily.</p>
+          </div>
+        </div>
+        <div class="gallery-item" style="animation-delay: 0.3s;">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="Food" />
+          <div class="gallery-overlay">
+             <h3 style="color: white; margin-bottom: 1rem;">Flavor</h3>
+             <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Taste the essence of the ocean.</p>
+          </div>
+        </div>
+        <div class="gallery-item" style="animation-delay: 0.4s;">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80" alt="Coffee" />
+          <div class="gallery-overlay">
+            <h3 style="color: white; margin-bottom: 1rem;">Aroma</h3>
+            <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Specialty beans, expertly roasted.</p>
+          </div>
+        </div>
+        <div class="gallery-item" style="animation-delay: 0.5s;">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Interior" />
+          <div class="gallery-overlay">
+            <h3 style="color: white; margin-bottom: 1rem;">Elegance</h3>
+            <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Designed for comfort and luxury.</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>© 2026 Al Dimashqi Restaurant | Taste the tradition of Damascus. All Rights Reserved.</p>
+    <div class="footer-content">
+      <div class="footer-info">
+        <a href="index.html" class="footer-logo">
+          <img src="assets/logo.png" alt="The View By Wave" width="80" height="80" />
+        </a>
+        <p>Al Rabi Tower, Saih Alkhor Suburb<br>Sharjah - United Arab Emirates</p>
+        <p>Phone: +971 56 611 8679</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/theviewbywave/" target="_blank" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link">📘</a>
+          <a href="#" class="social-link">🐦</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Opening Hours</h3>
+        <ul>
+          <li>Mon - Thu: 08:00 AM - 11:00 PM</li>
+          <li>Fri - Sun: 08:00 AM - 01:00 AM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 The View By Wave. All Rights Reserved. | <a href="https://www.instagram.com/theviewbywave/" target="_blank" style="color: var(--primary);">Follow us on Instagram</a></p>
+    </div>
   </footer>
 
   <script src="main.js"></script>
 </body>
 </html>
+

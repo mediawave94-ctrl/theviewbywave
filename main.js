@@ -3,12 +3,20 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileMenu = document.getElementById('mobileMenu');
   const header = document.querySelector('header');
   const themeToggle = document.getElementById('themeToggle');
-  const langToggle = document.getElementById('langToggle');
 
   // Mobile menu toggle
   if (menuBtn && mobileMenu) {
     menuBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('active');
+      mobileMenu.classList.add('active');
+      document.body.style.overflow = 'hidden'; // Prevent scrolling when menu is open
+    });
+  }
+
+  const closeBtn = document.getElementById('closeBtn');
+  if (closeBtn && mobileMenu) {
+    closeBtn.addEventListener('click', () => {
+      mobileMenu.classList.remove('active');
+      document.body.style.overflow = 'auto'; // Re-enable scrolling
     });
   }
 
@@ -38,26 +46,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // RTL/LTR Mode Logic
-  const currentDir = localStorage.getItem('dir') || 'ltr';
-  document.documentElement.setAttribute('dir', currentDir);
-  
-  if (langToggle) {
-    langToggle.innerText = currentDir === 'rtl' ? 'EN' : 'AR';
-    langToggle.addEventListener('click', () => {
-      let dir = document.documentElement.getAttribute('dir');
-      if (dir === 'rtl') {
-        document.documentElement.setAttribute('dir', 'ltr');
-        localStorage.setItem('dir', 'ltr');
-        langToggle.innerText = 'AR';
-      } else {
-        document.documentElement.setAttribute('dir', 'rtl');
-        localStorage.setItem('dir', 'rtl');
-        langToggle.innerText = 'EN';
-      }
-    });
-  }
-
   // Intersection Observer for Scroll Animations
   const observerOptions = {
     root: null,
@@ -69,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         entry.target.classList.add('animated');
-        observer.unobserve(entry.target); // Unobserve to animate only once
+        observer.unobserve(entry.target);
       }
     });
   }, observerOptions);
@@ -77,4 +65,29 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('.fade-in-up').forEach(el => {
     observer.observe(el);
   });
+
+  // Back to top button logic
+  const backToTop = document.createElement('button');
+  backToTop.id = 'backToTop';
+  backToTop.innerHTML = '↑';
+  backToTop.setAttribute('aria-label', 'Back to Top');
+  document.body.appendChild(backToTop);
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 500) {
+      backToTop.classList.add('active');
+    } else {
+      backToTop.classList.remove('active');
+    }
+  });
+
+  backToTop.addEventListener('click', () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  });
+
+
 });
+

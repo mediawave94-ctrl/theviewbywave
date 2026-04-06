@@ -3,15 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Menu | Al Dimashqi Restaurant</title>
-  <meta name="description" content="Discover the extensive menu of authentic Syrian dishes at Al Dimashqi Restaurant." />
+  <title>The Wave Menu | The View By Wave</title>
+  <meta name="description" content="Discover our curated menu of coastal cuisine and artisanal coffee at The View By Wave." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body class="bg-light">
 
-  <header>
+  <header id="header">
     <div class="nav-container">
-      <a href="index.html" class="logo">Al Dimashqi</a>
+        <a href="index.html" class="logo">
+          <img src="assets/logo.png" alt="The View By Wave" width="60" height="60" />
+        </a>
       <nav class="nav-links">
         <a href="index.html">Home</a>
         <a href="menu.html" class="active">Menu</a>
@@ -20,11 +22,11 @@
       </nav>
       <div class="controls">
         <button id="themeToggle" class="control-btn" aria-label="Toggle Dark Mode">🌓</button>
-        <button id="langToggle" class="control-btn" aria-label="Toggle RTL">AR</button>
         <button id="menuBtn" class="menu-toggle">☰</button>
       </div>
     </div>
     <div id="mobileMenu" class="mobile-menu">
+      <button id="closeBtn" class="close-btn" aria-label="Close Menu">×</button>
       <a href="index.html">Home</a>
       <a href="menu.html">Menu</a>
       <a href="about.html">About</a>
@@ -32,66 +34,166 @@
     </div>
   </header>
 
-  <div class="page-header" style="background-image: url('https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=1600&q=80'); background-size: cover; background-position: center; background-attachment: fixed;">
-    <h1 class="serif-text fade-in-up">Our Menu</h1>
-  </div>
+  <main>
+    <div class="blob" style="top: 10%; left: -10%;"></div>
+    <div class="blob" style="top: 40%; right: -10%; background: radial-gradient(circle, rgba(233, 196, 106, 0.1) 0%, transparent 70%);"></div>
 
-  <main class="section-padding">
-    <h2 class="section-title">Appetizers</h2>
-    <div class="grid-cards" style="margin-bottom: 5rem;">
-      <div class="menu-card fade-in-up" style="animation-delay: 0.1s;">
-        <div class="menu-card-img"><img src="assets/hummus-500x375.jpg" alt="Hummus" /></div>
-        <div class="menu-card-content">
-          <h3 class="menu-card-title serif-text">Classic Hummus <span style="float: inline-end; color: var(--primary-gold); font-family: 'Inter', sans-serif;">$8</span></h3>
-          <p class="menu-card-desc">Creamy chickpea dip with tahini, olive oil, and fresh pita.</p>
-        </div>
+    <section class="hero" style="height: 60vh;">
+      <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=1920&q=80" alt="Our Menu" />
+      <div class="hero-content">
+        <h1>The Wave Menu</h1>
+        <p>A curated collection of coastal flavors and artisanal brews.</p>
       </div>
-      <div class="menu-card fade-in-up" style="animation-delay: 0.2s;">
-        <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" alt="Salad" /></div>
-        <div class="menu-card-content">
-          <h3 class="menu-card-title serif-text">Fattoush Salad <span style="float: inline-end; color: var(--primary-gold); font-family: 'Inter', sans-serif;">$10</span></h3>
-          <p class="menu-card-desc">Mixed greens with toasted pita, radish, tomatoes, and pomegranate dressing.</p>
-        </div>
-      </div>
-      <div class="menu-card fade-in-up" style="animation-delay: 0.3s;">
-        <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1593504049359-74330189a345?auto=format&fit=crop&w=800&q=80" alt="Baba Ghanoush" /></div>
-        <div class="menu-card-content">
-          <h3 class="menu-card-title serif-text">Moutabal <span style="float: inline-end; color: var(--primary-gold); font-family: 'Inter', sans-serif;">$9</span></h3>
-          <p class="menu-card-desc">Roasted eggplant dip with tahini, garlic, and lemon juice.</p>
-        </div>
-      </div>
-    </div>
+    </section>
 
-    <h2 class="section-title">Main Courses</h2>
-    <div class="grid-cards">
-      <div class="menu-card fade-in-up" style="animation-delay: 0.1s;">
-        <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" alt="Mixed Grill" /></div>
-        <div class="menu-card-content">
-          <h3 class="menu-card-title serif-text">Al Dimashqi Mixed Grill <span style="float: inline-end; color: var(--primary-gold); font-family: 'Inter', sans-serif;">$25</span></h3>
-          <p class="menu-card-desc">A premium platter of shish tawook, lamb skewers, and kofta.</p>
+    <!-- Menu Categories Navigation -->
+    <section class="section-padding" style="padding-bottom: 0;">
+      <div style="display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2rem;">
+        <a href="#starters" class="btn-secondary" style="color: var(--primary); border-color: var(--primary); padding: 1rem 2rem; font-size: 0.8rem;">Starters</a>
+        <a href="#mains" class="btn-secondary" style="color: var(--primary); border-color: var(--primary); padding: 1rem 2rem; font-size: 0.8rem;">Mains</a>
+        <a href="#coffee" class="btn-secondary" style="color: var(--primary); border-color: var(--primary); padding: 1rem 2rem; font-size: 0.8rem;">Artisanal Coffee</a>
+        <a href="#mocktails" class="btn-secondary" style="color: var(--primary); border-color: var(--primary); padding: 1rem 2rem; font-size: 0.8rem;">Mocktails</a>
+        <a href="#desserts" class="btn-secondary" style="color: var(--primary); border-color: var(--primary); padding: 1rem 2rem; font-size: 0.8rem;">Desserts</a>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <!-- Starters -->
+      <h2 id="starters" class="section-title"><span>Fresh Beginnings</span>Coastal Starters</h2>
+      <div class="grid-cards" style="margin-bottom: 12rem;">
+        <div class="menu-card fade-in-up" style="animation-delay: 0.1s;">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80" alt="Shrimp" /></div>
+          <div class="menu-card-content">
+            <h3 class="menu-card-title">Grilled King Prawns <span class="menu-price">85</span></h3>
+            <p class="menu-card-desc">Marinated with lemon, garlic, and fresh herbs, served with a citrus dip.</p>
+          </div>
+        </div>
+        <div class="menu-card fade-in-up" style="animation-delay: 0.2s;">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=800&q=80" alt="Salad" /></div>
+          <div class="menu-card-content">
+            <h3 class="menu-card-title">Mediterranean Burrata <span class="menu-price">65</span></h3>
+            <p class="menu-card-desc">Creamy burrata with heirloom tomatoes, basil oil, and balsamic glaze.</p>
+          </div>
+        </div>
+        <div class="menu-card fade-in-up" style="animation-delay: 0.3s;">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1559181567-c3190ca9959b?auto=format&fit=crop&w=800&q=80" alt="Appetizer" /></div>
+          <div class="menu-card-content">
+            <h3 class="menu-card-title">Truffle Arancini <span class="menu-price">55</span></h3>
+            <p class="menu-card-desc">Crispy risotto balls filled with truffle-infused mozzarella.</p>
+          </div>
         </div>
       </div>
-      <div class="menu-card fade-in-up" style="animation-delay: 0.2s;">
-        <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&w=800&q=80" alt="Shawarma" /></div>
-        <div class="menu-card-content">
-          <h3 class="menu-card-title serif-text">Chicken Shawarma Plate <span style="float: inline-end; color: var(--primary-gold); font-family: 'Inter', sans-serif;">$18</span></h3>
-          <p class="menu-card-desc">Thinly sliced marinated chicken served with garlic sauce and fries.</p>
+
+      <!-- Mains -->
+      <h2 id="mains" class="section-title"><span>Heart of the Sea</span>Main Wave</h2>
+      <div class="grid-cards" style="margin-bottom: 12rem;">
+        <div class="menu-card fade-in-up" style="animation-delay: 0.1s;">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=80" alt="Salmon" /></div>
+          <div class="menu-card-content">
+            <h3 class="menu-card-title">Pan-Seared Salmon <span class="menu-price">120</span></h3>
+            <p class="menu-card-desc">Served with asparagus, lemon butter sauce, and roasted baby potatoes.</p>
+          </div>
+        </div>
+        <div class="menu-card fade-in-up" style="animation-delay: 0.2s;">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="Steak" /></div>
+          <div class="menu-card-content">
+            <h3 class="menu-card-title">Angus Ribeye <span class="menu-price">145</span></h3>
+            <p class="menu-card-desc">Premium 300g ribeye steak with truffle mash and peppercorn sauce.</p>
+          </div>
+        </div>
+        <div class="menu-card fade-in-up" style="animation-delay: 0.3s;">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=800&q=80" alt="Pasta" /></div>
+          <div class="menu-card-content">
+            <h3 class="menu-card-title">Seafood Linguine <span class="menu-price">95</span></h3>
+            <p class="menu-card-desc">Linguine pasta with fresh mussels, clams, and prawns in a spicy tomato sauce.</p>
+          </div>
         </div>
       </div>
-      <div class="menu-card fade-in-up" style="animation-delay: 0.3s;">
-        <div class="menu-card-img"><img src="assets/Fried kibbeh.jpg" alt="Kibbeh" /></div>
-        <div class="menu-card-content">
-          <h3 class="menu-card-title serif-text">Fried Kibbeh <span style="float: inline-end; color: var(--primary-gold); font-family: 'Inter', sans-serif;">$15</span></h3>
-          <p class="menu-card-desc">Bulgur wheat crust stuffed with minced lamb, pine nuts, and spices.</p>
+
+      <!-- Coffee Section -->
+      <h2 id="coffee" class="section-title"><span>Artisanal Brews</span>The Coffee Lab</h2>
+      <div class="grid-cards" style="margin-bottom: 12rem;">
+        <div class="menu-card fade-in-up">
+          <div class="menu-card-img"><img src="assets/latte.png" alt="Coffee" /></div>
+          <div class="menu-card-content">
+            <h3 class="menu-card-title">The Wave Latte <span class="menu-price">32</span></h3>
+            <p class="menu-card-desc">Our signature latte with a hint of sea salt caramel and gold leaf.</p>
+          </div>
+        </div>
+        <div class="menu-card fade-in-up">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="Flat White" /></div>
+          <div class="menu-card-content">
+            <h3 class="menu-card-title">Artisan Flat White <span class="menu-price">28</span></h3>
+            <p class="menu-card-desc">Double-shot of our specialty roast with silky micro-foam.</p>
+          </div>
+        </div>
+        <div class="menu-card fade-in-up">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=800&q=80" alt="V60" /></div>
+          <div class="menu-card-content">
+            <h3 class="menu-card-title">V60 Pour Over <span class="menu-price">35</span></h3>
+            <p class="menu-card-desc">Single-origin beans hand-poured to highlight complex flavor profiles.</p>
+          </div>
         </div>
       </div>
-    </div>
+
+      <!-- Desserts Section -->
+      <h2 id="desserts" class="section-title"><span>Sweet Waves</span>Dessert Haven</h2>
+      <div class="grid-cards">
+        <div class="menu-card fade-in-up">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=80" alt="Dessert" /></div>
+          <div class="menu-card-content">
+            <h3 class="menu-card-title">Molten Lava Cake <span class="menu-price">45</span></h3>
+            <p class="menu-card-desc">Served with Tahitian vanilla bean gelato and dark chocolate soil.</p>
+          </div>
+        </div>
+        <div class="menu-card fade-in-up">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80" alt="Pistachio" /></div>
+          <div class="menu-card-content">
+            <h3 class="menu-card-title">Pistachio Baklawa Cake <span class="menu-price">48</span></h3>
+            <p class="menu-card-desc">Layers of light sponge and crushed pistachios with honey glaze.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
-    <p>© 2026 Al Dimashqi Restaurant | Taste the tradition of Damascus. All Rights Reserved.</p>
+    <div class="footer-content">
+      <div class="footer-info">
+        <a href="index.html" class="footer-logo">
+          <img src="assets/logo.png" alt="The View By Wave" width="80" height="80" />
+        </a>
+        <p>Al Rabi Tower, Saih Alkhor Suburb<br>Sharjah - United Arab Emirates</p>
+        <p>Phone: +971 56 611 8679</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/theviewbywave/" target="_blank" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link">📘</a>
+          <a href="#" class="social-link">🐦</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Opening Hours</h3>
+        <ul>
+          <li>Mon - Thu: 08:00 AM - 11:00 PM</li>
+          <li>Fri - Sun: 08:00 AM - 01:00 AM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 The View By Wave. All Rights Reserved. | <a href="https://www.instagram.com/theviewbywave/" target="_blank" style="color: var(--primary);">Follow us on Instagram</a></p>
+    </div>
   </footer>
 
   <script src="main.js"></script>
 </body>
 </html>
+
